@@ -1,0 +1,505 @@
+===== Hour 1 =====
+
+--- Program 1: Hello World ---
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+
+--- Program 2: Variables Demo ---
+public class VariablesDemo {
+    public static void main(String[] args) {
+        int age = 20;
+        double salary = 35000.50;
+        char grade = 'A';
+        boolean isEmployed = true;
+
+        System.out.println("Age: " + age);
+        System.out.println("Salary: " + salary);
+        System.out.println("Grade: " + grade);
+        System.out.println("Employed: " + isEmployed);
+    }
+}
+
+--- Program 3: Data Types Demo ---
+public class DataTypesDemo {
+    public static void main(String[] args) {
+        byte b = 100;
+        short s = 32000;
+        int i = 123456;
+        long l = 123456789L;
+        float f = 12.34f;
+        double d = 123.456;
+        char c = 'Z';
+        boolean flag = false;
+
+        System.out.println("byte: " + b);
+        System.out.println("short: " + s);
+        System.out.println("int: " + i);
+        System.out.println("long: " + l);
+        System.out.println("float: " + f);
+        System.out.println("double: " + d);
+        System.out.println("char: " + c);
+        System.out.println("boolean: " + flag);
+    }
+}
+
+--- Program 4: Type Casting ---
+public class TypeCastingDemo {
+    public static void main(String[] args) {
+        int i = 100;
+        double d = i; // implicit casting
+        System.out.println("Int to double: " + d);
+
+        double x = 9.78;
+        int y = (int) x; // explicit casting
+        System.out.println("Double to int: " + y);
+    }
+}
+
+--- Program 5: Operators Demo ---
+public class OperatorsDemo {
+    public static void main(String[] args) {
+        int a = 10, b = 3;
+
+        System.out.println("Addition: " + (a + b));
+        System.out.println("Subtraction: " + (a - b));
+        System.out.println("Multiplication: " + (a * b));
+        System.out.println("Division: " + (a / b));
+        System.out.println("Modulus: " + (a % b));
+
+        System.out.println("Increment: " + (++a));
+        System.out.println("Decrement: " + (--b));
+
+        System.out.println("Is a > b? " + (a > b));
+        System.out.println("Is a == b? " + (a == b));
+    }
+}
+
+--- Program 6: Input from User ---
+import java.util.Scanner;
+
+public class UserInputDemo {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter your age: ");
+        int age = sc.nextInt();
+
+        System.out.println("Hello " + name + ", you are " + age + " years old.");
+        sc.close();
+    }
+}
+
+--- Program 7: Simple Calculator ---
+import java.util.Scanner;
+
+public class SimpleCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        double num1 = sc.nextDouble();
+
+        System.out.print("Enter second number: ");
+        double num2 = sc.nextDouble();
+
+        System.out.println("Addition: " + (num1 + num2));
+        System.out.println("Subtraction: " + (num1 - num2));
+        System.out.println("Multiplication: " + (num1 * num2));
+        System.out.println("Division: " + (num1 / num2));
+
+        sc.close();
+    }
+}
+
+--- Program 8: Conditional Demo ---
+import java.util.Scanner;
+
+public class ConditionalDemo {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter your score: ");
+        int score = sc.nextInt();
+
+        if (score >= 90) {
+            System.out.println("Grade: A");
+        } else if (score >= 75) {
+            System.out.println("Grade: B");
+        } else if (score >= 50) {
+            System.out.println("Grade: C");
+        } else {
+            System.out.println("Grade: F");
+        }
+
+        sc.close();
+    }
+}
+
+--- Program 9: Loop Demo ---
+public class LoopDemo {
+    public static void main(String[] args) {
+        System.out.println("For loop:");
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("i = " + i);
+        }
+
+        System.out.println("While loop:");
+        int j = 1;
+        while (j <= 5) {
+            System.out.println("j = " + j);
+            j++;
+        }
+    }
+}
+
+--- Program 10: Break/Continue Demo ---
+public class BreakContinueDemo {
+    public static void main(String[] args) {
+        System.out.println("Break example:");
+        for (int i = 1; i <= 10; i++) {
+            if (i == 5) break;
+            System.out.println(i);
+        }
+
+        System.out.println("Continue example:");
+        for (int i = 1; i <= 10; i++) {
+            if (i % 2 == 0) continue;
+            System.out.println(i);
+        }
+    }
+}
+
+===== Hour 2 =====
+
+--- Program 1: Check Even or Odd ---
+import java.util.Scanner;
+
+public class EvenOddCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num % 2 == 0) {
+            System.out.println(num + " is Even");
+        } else {
+            System.out.println(num + " is Odd");
+        }
+        sc.close();
+    }
+}
+
+--- Program 2: Find Largest of Two Numbers ---
+import java.util.Scanner;
+
+public class LargestOfTwo {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+        int a = sc.nextInt();
+        System.out.print("Enter second number: ");
+        int b = sc.nextInt();
+
+        if (a > b) {
+            System.out.println("Largest is: " + a);
+        } else {
+            System.out.println("Largest is: " + b);
+        }
+        sc.close();
+    }
+}
+
+--- Program 3: Find Largest of Three Numbers ---
+import java.util.Scanner;
+
+public class LargestOfThree {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter three numbers: ");
+        int a = sc.nextInt(), b = sc.nextInt(), c = sc.nextInt();
+
+        int largest;
+        if (a >= b && a >= c) {
+            largest = a;
+        } else if (b >= a && b >= c) {
+            largest = b;
+        } else {
+            largest = c;
+        }
+
+        System.out.println("Largest is: " + largest);
+        sc.close();
+    }
+}
+
+--- Program 4: Leap Year Check ---
+import java.util.Scanner;
+
+public class LeapYearCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a year: ");
+        int year = sc.nextInt();
+
+        if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0)) {
+            System.out.println(year + " is a Leap Year");
+        } else {
+            System.out.println(year + " is not a Leap Year");
+        }
+        sc.close();
+    }
+}
+
+--- Program 5: Positive, Negative or Zero ---
+import java.util.Scanner;
+
+public class NumberSignCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num > 0) {
+            System.out.println("Positive");
+        } else if (num < 0) {
+            System.out.println("Negative");
+        } else {
+            System.out.println("Zero");
+        }
+        sc.close();
+    }
+}
+
+--- Program 6: Simple Switch Case Calculator ---
+import java.util.Scanner;
+
+public class SwitchCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+        int a = sc.nextInt();
+        System.out.print("Enter second number: ");
+        int b = sc.nextInt();
+        System.out.print("Enter operator (+,-,*,/): ");
+        char op = sc.next().charAt(0);
+
+        switch (op) {
+            case '+': System.out.println("Result: " + (a + b)); break;
+            case '-': System.out.println("Result: " + (a - b)); break;
+            case '*': System.out.println("Result: " + (a * b)); break;
+            case '/': 
+                if (b != 0) System.out.println("Result: " + (a / b));
+                else System.out.println("Division by zero not allowed!");
+                break;
+            default: System.out.println("Invalid operator");
+        }
+        sc.close();
+    }
+}
+
+--- Program 7: Print First N Natural Numbers ---
+import java.util.Scanner;
+
+public class NaturalNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter N: ");
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= n; i++) {
+            System.out.print(i + " ");
+        }
+        sc.close();
+    }
+}
+
+--- Program 8: Sum of First N Natural Numbers ---
+import java.util.Scanner;
+
+public class SumNaturalNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter N: ");
+        int n = sc.nextInt();
+
+        int sum = 0;
+        for (int i = 1; i <= n; i++) {
+            sum += i;
+        }
+
+        System.out.println("Sum = " + sum);
+        sc.close();
+    }
+}
+
+--- Program 9: Multiplication Table of a Number ---
+import java.util.Scanner;
+
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(n + " x " + i + " = " + (n * i));
+        }
+        sc.close();
+    }
+}
+
+--- Program 10: Factorial of a Number ---
+import java.util.Scanner;
+
+public class Factorial {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+
+        long fact = 1;
+        for (int i = 1; i <= n; i++) {
+            fact *= i;
+        }
+
+        System.out.println("Factorial = " + fact);
+        sc.close();
+    }
+}
+
+===== Hour 3 =====
+
+--- Program 1: Print 1 to 10 using for loop ---
+public class ForLoop1to10 {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 10; i++) {
+            System.out.print(i + " ");
+        }
+    }
+}
+
+--- Program 2: Sum of Even Numbers 1 to N ---
+import java.util.Scanner;
+
+public class SumEvenNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter N: ");
+        int n = sc.nextInt();
+        int sum = 0;
+
+        for (int i = 2; i <= n; i += 2) {
+            sum += i;
+        }
+
+        System.out.println("Sum of even numbers = " + sum);
+        sc.close();
+    }
+}
+
+--- Program 3: Print Numbers in Reverse Order ---
+import java.util.Scanner;
+
+public class ReverseNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter N: ");
+        int n = sc.nextInt();
+
+        for (int i = n; i >= 1; i--) {
+            System.out.print(i + " ");
+        }
+        sc.close();
+    }
+}
+
+--- Program 4: While Loop Example (1 to 5) ---
+public class WhileLoopDemo {
+    public static void main(String[] args) {
+        int i = 1;
+        while (i <= 5) {
+            System.out.println("i = " + i);
+            i++;
+        }
+    }
+}
+
+--- Program 5: Do While Loop Example ---
+public class DoWhileDemo {
+    public static void main(String[] args) {
+        int i = 1;
+        do {
+            System.out.println("i = " + i);
+            i++;
+        } while (i <= 5);
+    }
+}
+
+--- Program 6: Print Stars in a Line ---
+public class StarsInLine {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            System.out.print("* ");
+        }
+    }
+}
+
+--- Program 7: Right Triangle Pattern ---
+public class RightTrianglePattern {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+--- Program 8: Inverted Triangle Pattern ---
+public class InvertedTrianglePattern {
+    public static void main(String[] args) {
+        for (int i = 5; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+--- Program 9: Pyramid Pattern ---
+public class PyramidPattern {
+    public static void main(String[] args) {
+        int rows = 5;
+        for (int i = 1; i <= rows; i++) {
+            for (int j = i; j < rows; j++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+
+--- Program 10: Number Triangle Pattern ---
+public class NumberTriangle {
+    public static void main(String[] args) {
+        int rows = 5;
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
